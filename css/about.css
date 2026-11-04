@@ -1,0 +1,248 @@
+*{
+margin:0;
+padding: 0;
+box-sizing: border-box;
+}
+:root{
+    --green: #d0f01b;
+    --light-gray: #f2f2f2;
+    --black:#090908;
+    --dark-gray:#4e4e50;
+
+}
+
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+header{
+    background-color: var(--light-gray);
+}
+
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px 30px;
+}
+
+.bag-icon{
+    width:30px;
+    height:30px;
+}
+
+.nav-link{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: var(--black);
+}
+
+.link-container{
+    display:flex;
+    gap: 40px;
+}
+
+#logo{
+    text-decoration:none;
+    color: var(--black);;
+    font-weight: bold;
+    font-size:2rem;
+}
+
+.banner{
+    width: 80%;
+    margin:auto;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:80px 0px;
+}
+
+#mission{
+    width: 80%;
+    margin:80px auto;
+    display:flex;
+    justify-content: space-between;
+    align-items:flex-start;
+    
+}
+
+.banner-heading{
+    font-weight: bold;
+    font-size: 4rem;
+    line-height: 1.1;
+}
+
+.banner-text{
+    color:var(--dark-gray);
+    max-width: 40ch;
+    margin: 20px 0px;
+    word-spacing: 0.2rem;
+
+}
+
+.left-banner, .left-mission{
+    width:40%;
+}
+
+
+
+.right-banner, .right-mission{
+    width:50%;
+}
+.right-banner-img{
+    width:100%;
+}
+
+#mission-pillars{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px,1fr));
+    margin-top:40px;
+    gap:20px;
+}
+
+.mission{
+    flex:1;
+}
+
+.btn-green{
+  border: none;
+  background-color: var(--black);
+  color: var(--green);
+  padding: 20px 40px;
+  border-radius: 7px;
+}
+
+h2{
+    font-size: 1rem;
+    margin-bottom: 10px;
+
+}
+#mission-subsection{
+    font-size: 2.2rem;
+    color: var(--black);
+    font-weight: 600;
+    margin: 20px 0px;
+}
+
+#missin, p{
+    max-width: 40ch;
+    font-size: 0.9rem;
+    color: var(--dark-gray)
+}
+h4{
+    margin-bottom: 10px;
+    margin-top:10px;
+}
+
+footer a {
+    text-decoration: none;
+
+}
+
+footer a img{
+    width: 25px;
+    height: 25px;
+
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    margin: 40px 0px;
+    gap: 15px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        padding: 18px 20px;
+    }
+
+    .link-container {
+        gap: 20px;
+    }
+
+    .banner {
+        width: 88%;
+        padding: 48px 0;
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .left-banner,
+    .right-banner {
+        width: 100%;
+    }
+
+    .banner-heading {
+        font-size: clamp(2.75rem, 9vw, 4rem);
+    }
+
+    #mission {
+        width: 88%;
+        margin: 56px auto;
+        flex-direction: column;
+        gap: 36px;
+    }
+
+    .left-mission,
+    .right-mission {
+        width: 100%;
+    }
+
+    #mission-pillars {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 16px;
+    }
+
+    #logo {
+        font-size: 1.6rem;
+    }
+
+    .link-container {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: clamp(16px, 6vw, 32px);
+    }
+
+    .banner {
+        width: 90%;
+        padding: 36px 0;
+        gap: 24px;
+    }
+
+    .banner-heading {
+        font-size: clamp(2.4rem, 12vw, 3.5rem);
+    }
+
+    #mission {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    #mission-subsection {
+        font-size: clamp(1.8rem, 8vw, 2.2rem);
+    }
+
+    #mission-pillars {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .btn-green {
+        padding: 16px 28px;
+    }
+
+    footer {
+        margin: 32px 0;
+    }
+}
